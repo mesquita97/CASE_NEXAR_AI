@@ -15,7 +15,7 @@ videos/
 
 # Logs
 *.log
-
+train_nexar_dataset.html
 # Environment and virtualenv
 .env
 *.env
