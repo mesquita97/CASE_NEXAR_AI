@@ -8,7 +8,7 @@ __pycache__/
 
 # VSCode
 .vscode/
-*/videos
+/videos/
 # MacOS
 .DS_Store
 
